@@ -14,7 +14,7 @@ All checks were run on the final build (`source/manuscript.tex`, `manuscript.pdf
 | Warnings | One overfull line of 0.73 pt (Fig. 1 caption), which is invisible. The rest are routine underfull vbox and bookmark-level notices. |
 | Pages | Manuscript 38; ESM_1 13 |
 
-**Before you submit:** Editorial Manager will compile the ZIP with pdflatex and show you the PDF to approve. Check that PDF against `Opol_AIR_manuscript.pdf`, especially the reference list and Fig. 1. If you want a local pdflatex run first, Overleaf (upload the ZIP, set the compiler to pdfLaTeX) or a MiKTeX install will do it.
+**Before you submit:** Editorial Manager will compile the ZIP with pdflatex and show you the PDF to approve. Check that PDF against `Opol_et_al_AIR_manuscript.pdf`, especially the reference list and Fig. 1. If you want a local pdflatex run first, Overleaf (upload the ZIP, set the compiler to pdfLaTeX) or a MiKTeX install will do it.
 
 ## 2. PRISMA flow, recounted
 

@@ -39,9 +39,21 @@ ABSTRACT = (OUT / '_build' / 'abstract.txt').read_text(encoding='utf-8').strip()
 
 FRONT = r"""\begin{document}
 
-\title[Reinforcement learning in IT incident triage: a systematic review]{Reinforcement Learning for Investigating, Acting and Escalating in IT Incident Triage and Response: A Systematic Literature Review}
+\enlargethispage{\baselineskip}
 
-\author*{\fnm{Charis} \sur{Opol}}\email{B29654@students.ucu.ac.ug}\email{charisopol@gmail.com}
+\title[Reinforcement learning in IT incident triage: a systematic review]{Reinforcement Learning for IT Incident Triage and Response: A Systematic Literature Review of Investigation, Action and Escalation}
+
+\author*{\fnm{Charis} \sur{Opol}~\href{https://orcid.org/0009-0003-7417-7984}{\includegraphics[height=8pt]{orcid.png}}}\email{B29654@students.ucu.ac.ug}\email{charisopol@gmail.com}
+
+\author{\fnm{Lisa Lusinga} \sur{Namugenyi}}
+
+\author{\fnm{Nathaniel} \sur{Mugenyi}}
+
+\author{\fnm{Daniel Magero} \sur{Mugulo}}
+
+\author{\fnm{Cole Rodney} \sur{Migisha}}
+
+\author{\fnm{Ian Raymond} \sur{Osolo}}
 
 \affil*{\orgdiv{Department of Computing and Technology, Faculty of Engineering, Design and Technology}, \orgname{Uganda Christian University}, \orgaddress{\city{Kampala}, \state{Mukono District}, \country{Uganda}}}
 
@@ -50,13 +62,6 @@ FRONT = r"""\begin{document}
 \keywords{Reinforcement learning, IT incident management, Incident triage, Escalation, Safe reinforcement learning, Systematic literature review}
 
 \maketitle
-
-\noindent ORCID: Charis Opol \url{https://orcid.org/0009-0003-7417-7984}
-
-\begin{samepage}
-\bmhead{Acknowledgements}
-The author thanks Dr Innocent Ndibatya for his guidance and the colleagues who peer-reviewed this work.
-\end{samepage}
 
 """
 
@@ -373,7 +378,7 @@ The audit files that support the findings of this review are provided as Online 
 The scripts that combined the exports, applied the automated filters and generated the tables and counts are included in Online Resource~2 (see Data availability). No other materials were produced.
 
 \bmhead{Author contributions}
-Charis Opol is the sole author. She conceived and designed the review, ran the database searches, retrieved the full texts, conducted the screening, data extraction and quality appraisal with the AI assistance described in Section~\ref{sec:ai}, synthesised the evidence, and wrote and revised the manuscript. She read and approved the final manuscript.
+Charis Opol conceived and designed the review, ran the database searches, retrieved the full texts, conducted the screening, data extraction and quality appraisal with the AI assistance described in Section~\ref{sec:ai}, and synthesised the evidence and wrote the manuscript. Lisa Lusinga Namugenyi, Nathaniel Mugenyi, Daniel Magero Mugulo, Cole Rodney Migisha and Ian Raymond Osolo supervised the work and critically reviewed and revised the manuscript. All authors read and approved the final manuscript.
 
 \bmhead{Use of artificial intelligence tools}
 The use of an AI assistant in conducting this review is described in Section~\ref{sec:ai}.

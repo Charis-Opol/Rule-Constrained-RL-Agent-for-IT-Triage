@@ -4,7 +4,7 @@ The guidelines say: "Author Contribution information and Competing Interest info
 
 ## Author contributions
 
-> Charis Opol is the sole author. She conceived and designed the review, ran the database searches, retrieved the full texts, conducted the screening, data extraction and quality appraisal with the AI assistance described in the Methods (Section 2.11), synthesised the evidence, and wrote and revised the manuscript. She read and approved the final manuscript.
+> Charis Opol conceived and designed the review, ran the database searches, retrieved the full texts, conducted the screening, data extraction and quality appraisal with the AI assistance described in the Methods (Section 2.11), and synthesised the evidence and wrote the manuscript. Lisa Lusinga Namugenyi, Nathaniel Mugenyi, Daniel Magero Mugulo, Cole Rodney Migisha and Ian Raymond Osolo supervised the work and critically reviewed and revised the manuscript. All authors read and approved the final manuscript.
 
 (If the interface offers CRediT roles, tick all of these: Conceptualization, Methodology, Investigation, Data curation, Formal analysis, Software, Visualization, Writing – original draft, Writing – review & editing.)
 
@@ -32,4 +32,4 @@ Answered (Q3, 2026-11-04). The interface sends this to CrossMark.
 
 - **Article type:** Review (if the menu offers it).
 - **Editorial-board member:** if you are on the board of this journal, say so in the Competing Interest field (guidelines, *Submitting Declarations*).
-- **Authorship:** sole author. The journal doesn't allow authorship changes after submission.
+- **Authorship:** six authors (Charis Opol, corresponding; Lisa Lusinga Namugenyi; Nathaniel Mugenyi; Daniel Magero Mugulo; Cole Rodney Migisha; Ian Raymond Osolo). The journal doesn't allow authorship changes after submission, so confirm the author list and order with everyone before submitting.

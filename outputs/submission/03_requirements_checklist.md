@@ -9,7 +9,7 @@ Status key: **PASS** = met and checked. **PENDING** = done, but waiting on somet
 | # | Requirement (source) | Status | Evidence / note |
 |---|---|---|---|
 | A1 | Not published before and not under consideration elsewhere (Manuscript Submission) | PASS | Author confirmed 2026-11-04: the report is not submitted anywhere else. |
-| A2 | Editable source files and a compiled PDF (Source Files; Text Formatting) | PASS | `Opol_AIR_source.zip` and `Opol_AIR_manuscript.pdf` |
+| A2 | Editable source files and a compiled PDF (Source Files; Text Formatting) | PASS | `Opol_et_al_AIR_source.zip` and `Opol_et_al_AIR_manuscript.pdf` |
 | A3 | Author contributions and competing interests entered in the submission interface; only that version is published (Submitting Declarations) | PENDING | Draft wording in `07_submission_interface_text.md` |
 | A4 | No authorship changes after submission (Please note) | PASS | Sole author: Charis Opol |
 | A5 | Title concise and informative (Title Page) | PASS | Unchanged from the original |

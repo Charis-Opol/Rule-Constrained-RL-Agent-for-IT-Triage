@@ -2,7 +2,7 @@
 
 | # | Deliverable | File |
 |---|---|---|
-| 1 | Flat LaTeX source (tex, cls, bst, bib, bbl, Fig1–3 .eps, with .pdf twins) and the compiled PDF | `Opol_AIR_source.zip`, `Opol_AIR_manuscript.pdf` (unzipped copy in `source/`) |
+| 1 | Flat LaTeX source (tex, cls, bst, bib, bbl, Fig1–3 .eps, with .pdf twins) and the compiled PDF | `Opol_et_al_AIR_source.zip`, `Opol_et_al_AIR_manuscript.pdf` (unzipped copy in `source/`) |
 | 2 | Supplementary Information | `ESM/ESM_1.pdf` (Online Resource 1: Tables S1–S4), `ESM/ESM_2.xlsx` (Online Resource 2: audit files) |
 | 3 | Requirements checklist (pass/fail) | `03_requirements_checklist.md` |
 | 4 | Change log | `04_change_log.md` |
