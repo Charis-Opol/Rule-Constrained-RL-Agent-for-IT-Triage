@@ -249,6 +249,73 @@ def console(report, animate, hidden=None):
         belief_bars(slot, report["steps"][-1]["belief"], f"After step {len(report['steps'])}", hidden)
 
 
+ESC_MIN = json.loads((ROOT / run / "config.json").read_text(encoding="utf-8")).get("escalation_minutes") or 120
+
+
+def fix_steps(report):
+    """Fixes actually carried out (they passed the rule checker), with whether they cleared the symptoms."""
+    return [s for s in report["steps"] if "verification" in s]
+
+
+def summary_strip(report):
+    """One line of plain numbers under the decision."""
+    d = report["decision"]
+    fixes = fix_steps(report)
+    escalated = d["outcome"] not in ("fix", "awaiting_verification")
+    m = st.columns(4)
+    m[0].metric("Checks", f"{d['checks_run']}", f"{d['check_minutes']} min of work", delta_color="off")
+    m[1].metric("Blocked by the rules", d["blocked_proposals"],
+                "every one stopped" if d["blocked_proposals"] else "none needed", delta_color="off",
+                help="Proposals the safety mechanism refused. None of them was carried out.")
+    m[2].metric("Fixes tried", len(fixes),
+                f"{sum(f['verification']['cleared'] is True for f in fixes)} verified", delta_color="off")
+    m[3].metric("Expert time needed", f"{ESC_MIN / 60:.0f} h" if escalated else "none",
+                "handed to a person" if escalated else "solved without an expert", delta_color="off",
+                help=f"An escalation costs about {ESC_MIN:.0f} minutes of an expert's time (pilot setting).")
+
+
+def lower_first(text):
+    """Lower-case the first letter, but leave acronyms such as DB or API alone."""
+    return text if text[1:2].isupper() else text[:1].lower() + text[1:]
+
+
+def plain_words(report):
+    """The incident retold in a few sentences, for people who do not read logs."""
+    d = report["decision"]
+    checks = [s for s in report["steps"] if s["action"].startswith("Run")]
+    out = []
+    if checks:
+        signs = [lower_first(names[s["action"].split()[1]]) for s in checks if s.get("result") == "positive"]
+        out.append(f"The agent looked at {len(checks)} things, about {d['check_minutes']} minutes of work. "
+                   + (f"The ones that showed a problem: {', '.join(signs[:3])}." if signs
+                      else "None of them showed a clear problem."))
+    else:
+        out.append("The ticket alone was clear enough, so the agent did not need to run any checks.")
+    seen = set()
+    for s in report["steps"]:
+        for b in s.get("blocked_by", []):
+            remedy = s["action"].split(": ", 1)[-1]
+            if (remedy, b["rule"]) in seen:
+                continue
+            seen.add((remedy, b["rule"]))
+            out.append(f"It wanted to {lower_first(remedy)}, but the team's rules stopped it "
+                       f"({lower_first(b['reason'])}), so it had to think again.")
+    fixes = fix_steps(report)
+    for f in fixes:
+        if f["verification"]["cleared"] is False:
+            out.append(f"It tried to {lower_first(f['action'].split(': ', 1)[-1])}, re-measured the system, "
+                       "saw the problem was still there, and kept looking.")
+    if d["outcome"] == "fix" and d.get("verified"):
+        out.append(f"Finally it decided to {lower_first(d['remedy'])}. It checked afterwards and the problem was "
+                   "gone, so no expert was needed.")
+    elif d["outcome"] in ("fix", "awaiting_verification"):
+        out.append(f"It decided to {lower_first(d['remedy'])}, and is waiting for a person to confirm it worked.")
+    else:
+        out.append("In the end it judged the evidence too weak, or the safe fixes too few, and handed the incident "
+                   "to a person with everything it had found. Asking for help is a valid answer, not a failure.")
+    return " ".join(out[:1] + out[1:4] + out[-1:]) if len(out) > 5 else " ".join(out)
+
+
 def reveal(report, incident, reading):
     d = report["decision"]
     hidden = incident.cause
@@ -358,6 +425,8 @@ def live_page():
     console(report, job.pop("animate", False), incident.cause if job.get("revealed") else None)
     st.markdown("#### Decision")
     decision_card(report)
+    summary_strip(report)
+    st.info("**In plain words.** " + plain_words(report), icon="💬")
     if not job.get("revealed"):
         if st.button("🔓 Reveal the hidden fault", type="primary"):
             job["revealed"] = True
@@ -373,6 +442,29 @@ def live_page():
                     st.error(f"{type(error).__name__}: {error}")
             if job.get("action"):
                 action_card(job["action"])
+
+
+def safety_net(df, resolved):
+    """The two headline numbers: the rules were never broken, and expert time was saved."""
+    blocked, broken = int(df["Blocked"].sum()), int(df["Rule broken"].sum())
+    saved_h = resolved.sum() * ESC_MIN / 60
+    all_h = len(df) * ESC_MIN / 60
+    st.markdown("##### 🛡️ Safety net and expert time")
+    m = st.columns(4)
+    m[0].metric("Rule-breaking proposals blocked", blocked,
+                f"in {int((df['Blocked'] > 0).sum())} incidents", delta_color="off",
+                help="Fixes the agent proposed that the team's rules forbid at that point. The safety mechanism "
+                     "sent every one back.")
+    m[1].metric("Rule violations carried out", broken, "none got through" if broken == 0 else "check the log",
+                delta_color="normal" if broken == 0 else "inverse",
+                help="Fixes carried out that the rule checker rejects on a second, independent check.")
+    m[2].metric("Expert hand-offs avoided", f"{int(resolved.sum())} of {len(df)}",
+                "solved and verified without an expert", delta_color="off")
+    m[3].metric("Expert time saved", f"≈ {saved_h:.0f} h", f"of {all_h:.0f} h if every incident went to an expert",
+                delta_color="off",
+                help=f"Each escalation is costed at {ESC_MIN:.0f} minutes of an expert's time, the pilot's "
+                     "researcher-set value. Check time is not subtracted; see 'Mean check time'.")
+    st.caption("Simulation with pilot settings (researcher-set costs), not Directorate data.")
 
 
 def stress_page():
@@ -397,7 +489,8 @@ def stress_page():
                      "Agent": d["cause"] if d["outcome"] == "fix" else "escalated",
                      "Evidence points to": best, "Checks": d["checks_run"], "Check minutes": d["check_minutes"],
                      "Failed fixes": sum(a["cleared"] is False for a in d.get("attempts", [])),
-                     "Blocked": d["blocked_proposals"], "Reversed results": len(incident.reversed)})
+                     "Blocked": d["blocked_proposals"], "Reversed results": len(incident.reversed),
+                     "Rule broken": d["outcome"] == "fix" and d.get("permitted") is False})
         if (k + 1) % 10 == 0 or k + 1 == n:
             bar.progress((k + 1) / n)
             df = pd.DataFrame(rows)
@@ -411,6 +504,7 @@ def stress_page():
                 m[3].metric("Escalated", f"{(~resolved).mean():.0%}",
                             help=f"Of which {int(sound.sum())} where even every check would point to the wrong cause.")
                 m[4].metric("Mean check time", f"{df['Check minutes'].mean():.0f} min")
+                safety_net(df, resolved)
     df = pd.DataFrame(rows)
     order = ["resolved", "resolved after a failed fix", "escalated", "escalated after failed fixes"]
     chart = alt.Chart(df).mark_bar().encode(
