@@ -1,0 +1,456 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(manuscript.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(ieeeaccess.cls
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/ieeetran\IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1ptm.fd)
+-- Using 8.5in x 11in (letter) paper.
+-- Using PDF output.
+-- This is a 10 point document.
+) (C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifpdf.sty
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/xkeyval\xkeyval.sty
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkeyval.tex
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkvutils.tex
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\keyval.tex)))
+){C:/Users/chari/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{./t1-times.m
+ap}{./t1-formata.map}{./t1-giovannistd.map}
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/graphics\color.sty
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg)
+
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+)
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+) (spotcolor.sty
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg)))) (C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/cite\cite.sty)
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty))
+ (C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty)
+ (C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty)
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty)
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty)
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def) (manuscript.aux)
+-- Lines per column: 56 (exact).
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1ptm.fd)
+(t1times.fd)
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty) (C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/grfext\grfext.sty
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty))
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+))
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty)
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg)) (C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+Overfull \hbox (9.2679pt too wide) in paragraph at lines 43--43
+[]  
+
+Overfull \hbox (9.2679pt too wide) in paragraph at lines 43--43
+[]  
+
+Underfull \vbox (badness 6641) has occurred while \output is active
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[1 <./logo.png> <./bullet.png>]
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 124.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[2 <./notaglinelogo.png>]
+(C:\Users\chari\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1pcr.fd)
+
+LaTeX Font Warning: Font shape `T1/pcr/n/n' undefined
+(Font)              using `T1/pcr/m/n' instead on input line 159.
+
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 180.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[3{C:/Users/chari/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}]
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 218.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[4]
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 269.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[5]
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 345.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[6]
+Underfull \vbox (badness 2384) has occurred while \output is active
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 386.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[7 <./opol1.pdf>]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 497.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[8]
+Underfull \vbox (badness 5245) has occurred while \output is active
+Underfull \hbox (badness 1436) in paragraph at lines 504--505
+\T1/times/n/n/10 Koupaei and Demirkol [34] set false-positive and false-
+
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 505.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[9 <./opol2.pdf>]
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 529.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[10]
+Underfull \vbox (badness 1460) has occurred while \output is active
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 565.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[11]
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 633.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[12]
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 665.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[13]
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 711.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[14]
+Underfull \hbox (badness 1859) in paragraph at lines 715--716
+[]\T1/times/n/n/10 For the re-view it-self, the ci-ta-tion search-ing that was
+
+Overfull \hbox (2.43633pt too wide) in paragraph at lines 725--726
+\T1/times/b/n/10 Supplementary File 1 \T1/times/n/n/10 (\T1/pcr/n/n/10 opol_sup
+plementary_1.pdf\T1/times/n/n/10 ):
+
+Overfull \hbox (18.43633pt too wide) in paragraph at lines 727--728
+[]\T1/times/b/n/10 Supplementary File 2 \T1/times/n/n/10 (\T1/pcr/n/n/10 opol_s
+upplementary_2.xlsx\T1/times/n/n/10 ):
+
+Overfull \hbox (0.77629pt too wide) in paragraph at lines 730--731
+\T1/times/n/n/10 ery screened record (\T1/pcr/n/n/10 exclusion_traceability.csv
+\T1/times/n/n/10 ),
+
+Overfull \hbox (35.83632pt too wide) in paragraph at lines 730--731
+\T1/times/n/n/10 the out-come of ev-ery re-port sought (\T1/pcr/n/n/10 fulltext
+_decisions.csv\T1/times/n/n/10 ),
+
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 731.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[15 <./opol3.pdf>] (manuscript.bbl
+Underfull \hbox (badness 1448) in paragraph at lines 113--117
+[]\T1/times/n/n/7.61 M. Al-shiekh, R. Bloem, R. Ehlers, B. Könighofer, S. Nieku
+m, and
+
+Underfull \hbox (badness 2856) in paragraph at lines 150--154
+[]\T1/times/n/n/7.61 K. Ham-mar, Y. Li, T. Alp-can, E. C. Lupu, and D. P. Bert-
+sekas,
+
+Underfull \hbox (badness 3919) in paragraph at lines 163--167
+[]\T1/times/n/n/7.61 S. Ren, J. Jin, G. Niu, and Y. Liu, ``ARCS: adap-tive re-i
+n-force-
+
+Underfull \hbox (badness 1521) in paragraph at lines 163--167
+\T1/times/n/n/7.61 strat-egy op-ti-miza-tion,'' \T1/times/n/it/7.61 Appl Sci\T1
+/times/n/n/7.61 , vol. 15, no. 2, p. 951, 2025, doi:
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 175.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[16]
+Underfull \hbox (badness 4108) in paragraph at lines 236--241
+[]\T1/times/m/n/7.61 F. Con-trac-tor, L. Li, and R. Al Mal-lah, ``Learn-ing to 
+com-mu-ni-
+
+Underfull \hbox (badness 1675) in paragraph at lines 236--241
+\T1/times/m/n/7.61 fence,'' in \T1/times/n/it/7.61 Pro-ceed-ings of the In-ter-
+na-tional Con-fer-ence on Ma-chine
+
+Underfull \hbox (badness 5667) in paragraph at lines 236--241
+\T1/times/n/it/7.61 Learn-ing and Cy-ber-net-ics (ICMLC 2025)\T1/times/m/n/7.61
+ , 2025, pp. 26--31, doi:
+
+Underfull \hbox (badness 2213) in paragraph at lines 271--276
+[]\T1/times/m/n/7.61 S. Noorul Has-san and K. Sivara-man, ``An in-tel-li-gent p
+roac-tive cy-
+
+Underfull \hbox (badness 5119) in paragraph at lines 271--276
+\T1/times/m/n/7.61 ber threat pre-dic-tion model lever-ag-ing self-supervised d
+eep learn-
+
+Underfull \hbox (badness 4013) in paragraph at lines 271--276
+\T1/times/m/n/7.61 ing and reinforcement-based con-trol strate-gies,'' in \T1/t
+imes/n/it/7.61 Pro-ceed-ings of
+
+Underfull \hbox (badness 2205) in paragraph at lines 271--276
+\T1/times/n/it/7.61 the 2026 In-ter-na-tional Con-fer-ence on Trends in Quan-tu
+m Com-put-
+
+Underfull \hbox (badness 5490) in paragraph at lines 278--282
+\T1/times/m/n/7.61 ci-dent re-sponse de-ci-sions us-ing deep re-in-force-ment l
+earn-ing,'' \T1/times/n/it/7.61 Int
+
+Underfull \hbox (badness 3128) in paragraph at lines 278--282
+\T1/times/n/it/7.61 J Electr Com-put Eng\T1/times/m/n/7.61 , vol. 12, no. 6, pp
+. 6768--6776, 2022, doi:
+
+Underfull \hbox (badness 1917) in paragraph at lines 324--328
+[]\T1/times/m/n/7.61 A. Jaber, M. En-dregard, F. Mancini, and G. Grov, ``Missio
+n-aware
+
+Underfull \hbox (badness 1354) in paragraph at lines 337--341
+[]\T1/times/m/n/7.61 Y. Wang, Z. Zhu, Q. Fu, Y. Ma, and P. He, ``MRCA: metric-l
+evel
+
+Underfull \hbox (badness 1990) in paragraph at lines 337--341
+\T1/times/n/it/7.61 ceed-ings of the 39th ACM/IEEE In-ter-na-tional Con-fer-enc
+e on Au-to-
+)
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 741.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[17]
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 760.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[18]
+
+LaTeX Font Warning: Font shape `T1/formata/m/sl' undefined
+(Font)              using `T1/formata/m/it' instead on input line 760.
+
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Overfull \hbox (505.12177pt too wide) has occurred while \output is active
+[]
+
+Underfull \hbox (badness 10000) has occurred while \output is active
+[]
+[19] (manuscript.aux)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ )
+(see the transcript file for additional information)<C:/Users/chari/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/chari/App
+Data/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/ch
+ari/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/
+Users/chari/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.
+pfb><./t1-formata-bold.pfb><./t1-formata-condmedium.pfb><./t1-formata-medium.pf
+b><./t1-formata-mediumitalic.pfb><./t1-formata-regular.pfb><./t1-giovannistd-bo
+okitalic.pfb><./t1-times-bold.pfb><./t1-times-italic.pfb><./t1-times.pfb><C:/Us
+ers/chari/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb>
+Output written on manuscript.pdf (19 pages, 506252 bytes).
+Transcript written on manuscript.log.
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.
