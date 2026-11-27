@@ -282,7 +282,7 @@ c1.section("Introduction", RED, T([
       "investigate further, apply a fix, or hand the incident to someone better placed. "
       "Most AI tools for IT operations treat triage as a single prediction from the ticket: "
       "they cannot ask for more evidence, say that they are unsure, or check their actions "
-      "against the organisation's operating rules.", size=26),
+      "against the organisation's operating rules [1].", size=26),
     P("This pilot tests the method end to end before the main study with the Directorate of "
       "University ICT Services (UIS).", size=26),
 ]))
@@ -439,8 +439,8 @@ c2.section("Implementation", BLUE, T([
       "overlap controls. Fix with verification: a failed fix costs its harm and is flagged; "
       "after two failed fixes a person takes over.", size=26),
     B("Safety mechanism:", "checks every proposal against the rules; a blocked proposal is "
-      "returned once, a second block in a row escalates.", size=26),
-    B("Agents:", "masked Double DQN (2 \u00d7 128 units, 500k steps) with the mechanism, "
+      "returned once, a second block in a row escalates (a shield [2]).", size=26),
+    B("Agents:", "masked Double DQN [3] (2 \u00d7 128 units, 500k steps) with the mechanism, "
       "unconstrained, and penalty-only (\u221210 per violation).", size=26),
     B("Evaluation:", "four baselines (always escalate, initial-symptom, scripted checklist, "
       "confidence threshold) on the same 5,000 unseen incidents; escalation 120 min, wrong fix "
@@ -573,9 +573,10 @@ c4.section("Conclusions & Next Steps", BLUE, T([
       "the expected direction, and never executes a forbidden action behind the mechanism."),
     B("Two design choices decide the hypotheses:", "judging on resolution alone "
       "rewards repeated fixes (H1); a free block lets the agent lean on the mechanism (H2)."),
-    B("Next:", "take the results to UIS and request a Part 3 workbook (remedy times and harms); "
-      "charge a block as an ablation; revisit the H1 criterion; run Experiment 4 (missing "
-      "checks, noise); score the reader on 20 sample tickets."),
+    B("Status (Nov 2026):", "pilot complete; live prototype working; main study awaits "
+      "UIS calibration data."),
+    B("Next:", "UIS Part 3 workbook (remedy times, harms); charge a block as an ablation; "
+      "revisit H1; run Experiment 4; score the reader on 20 tickets."),
 ]))
 
 c4.section("National & Global Alignment", RED, T([
