@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Poster and Demo: 3-Minute Script</title>
+<style>
+  @font-face { font-family: "Poppins"; src: url("fonts/Poppins-Medium.ttf"); font-weight: 500; }
+  @font-face { font-family: "Poppins"; src: url("fonts/Poppins-SemiBold.ttf"); font-weight: 600; }
+  @font-face { font-family: "Lora"; src: url("fonts/Lora-Variable.ttf"); font-weight: 400 700; font-style: normal; }
+  @font-face { font-family: "Lora"; src: url("fonts/Lora-Italic-Variable.ttf"); font-weight: 400 700; font-style: italic; }
+
+  :root {
+    --dark: #141413; --light: #faf9f5; --mid: #b0aea5; --rule: #e8e6dc;
+    --orange: #d97757; --blue: #6a9bcc; --green: #788c5d;
+  }
+  @page { size: A4; margin: 18mm 18mm 16mm 18mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: var(--dark); }
+  body { font-family: "Lora", Georgia, serif; font-size: 11pt; line-height: 1.5;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  header { border-bottom: 2px solid var(--orange); padding-bottom: 10pt; margin-bottom: 14pt; }
+  .eyebrow { font-family: "Poppins", sans-serif; font-weight: 500; font-size: 8.5pt;
+             letter-spacing: .12em; text-transform: uppercase; color: var(--orange); margin: 0 0 4pt; }
+  h1 { font-family: "Poppins", sans-serif; font-weight: 600; font-size: 24pt; line-height: 1.15; margin: 0 0 6pt; }
+  .sub { margin: 0; color: #4a4945; font-size: 10.5pt; }
+
+  .key { display: flex; gap: 16pt; font-family: "Poppins", sans-serif; font-size: 8.5pt; font-weight: 500;
+         color: #4a4945; margin: 0 0 14pt; }
+  .key span::before { content: ""; display: inline-block; width: 8pt; height: 8pt; border-radius: 2pt;
+                      margin-right: 5pt; vertical-align: -1pt; }
+  .key .k-say::before { background: var(--dark); }
+  .key .k-do::before { background: var(--orange); }
+  .key .k-if::before { background: var(--blue); }
+
+  section { margin: 0 0 14pt; }
+  h2 { font-family: "Poppins", sans-serif; font-weight: 600; font-size: 13.5pt; margin: 16pt 0 6pt;
+       display: flex; align-items: baseline; gap: 8pt; break-after: avoid; }
+  h2 .num { color: var(--orange); }
+  h2 .time { margin-left: auto; font-weight: 500; font-size: 8.5pt; color: var(--mid); letter-spacing: .04em; }
+
+  .do { font-family: "Poppins", sans-serif; font-weight: 500; font-size: 9pt; color: var(--orange);
+        margin: 8pt 0 4pt; break-after: avoid; }
+  .do::before { content: "▸ "; }
+
+  .say { border-left: 3px solid var(--dark); padding: 1pt 0 1pt 11pt; margin: 4pt 0 8pt; break-inside: avoid; }
+  .say p { margin: 0 0 6pt; }
+  .say p:last-child { margin-bottom: 0; }
+  .say ul { margin: 2pt 0 0; padding-left: 14pt; }
+  .say li { margin: 0 0 4pt; }
+  .cue { font-family: "Poppins", sans-serif; font-weight: 500; font-size: 8.5pt; color: var(--orange); }
+  .fill { font-family: "Poppins", sans-serif; font-weight: 600; font-size: 9pt; background: #f3e2d9;
+          color: #a4492c; padding: 0 3pt; border-radius: 2pt; }
+
+  .if { background: #eef3f8; border-left: 3px solid var(--blue); padding: 7pt 11pt; margin: 6pt 0 10pt;
+        break-inside: avoid; }
+  .if .label { font-family: "Poppins", sans-serif; font-weight: 600; font-size: 8.5pt; color: #3f6f9c;
+               text-transform: uppercase; letter-spacing: .08em; margin: 0 0 4pt; }
+  .if p { margin: 0 0 5pt; }
+  .if p:last-child { margin-bottom: 0; }
+
+  .close { background: var(--dark); color: var(--light); padding: 12pt 14pt; border-radius: 4pt; break-inside: avoid; }
+  .close h2 { color: var(--light); margin-top: 0; }
+  .close h2 .num { color: var(--orange); }
+  .close p { margin: 0 0 7pt; }
+  .close p:last-child { margin-bottom: 0; }
+  .close .note { font-family: "Poppins", sans-serif; font-weight: 500; font-size: 8.5pt; color: var(--orange); }
+
+  footer { margin-top: 14pt; padding-top: 8pt; border-top: 1px solid var(--rule);
+           font-family: "Poppins", sans-serif; font-size: 8pt; color: var(--mid); }
+</style>
+</head>
+<body>
+
+<header>
+  <p class="eyebrow">Poster + live demo · 3-minute speaking script</p>
+  <h1>Investigate, fix or escalate in three minutes</h1>
+  <p class="sub">About 430 spoken words. One live incident and the stress test only. Leave out “Someone plants the
+  fault” and “Your own ticket”: the local model alone takes about 30 s to read a ticket.</p>
+</header>
+
+<div class="if">
+  <p class="label">Before you start · not counted in the 3 minutes</p>
+  <p>Run <b>run_live_demo.bat</b> and open http://localhost:8502. Check the sidebar shows 🟢 and set playback to
+  about 1.2 s per step.</p>
+  <p>Tab 1: <b>Live incident</b> · “Random hidden fault” · press <b>New incident</b> so it is ready to run.<br>
+  Tab 2: <b>Stress test</b> · slider at 200 · run it once beforehand so the tiles are ready to show.</p>
+</div>
+
+<div class="key">
+  <span class="k-say">Say this</span>
+  <span class="k-do">Do this</span>
+  <span class="k-if">Depends on the screen</span>
+</div>
+
+<section>
+  <h2><span class="num">1</span> The problem <span class="time">0:00 – 0:25</span></h2>
+  <p class="do">Poster · point to Introduction and Problem Statement</p>
+  <div class="say">
+    <p>When a system breaks at the Directorate, someone has to decide: investigate more, try a fix, or hand it to
+    an expert, before they know the cause. Most AI tools for IT operations make one prediction from the ticket.
+    They cannot ask for more evidence, and they do not check the team's rules. In 34 studies I reviewed, no agent
+    learns when to investigate, fix or escalate. That is the gap.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">2</span> How it works <span class="time">0:25 – 0:55</span></h2>
+  <p class="do">Poster · trace the System Architecture boxes with your finger</p>
+  <div class="say">
+    <p>A ticket and its logs come in. A reader turns them into a fixed evidence form. A DQN agent, trained in a
+    simulator built from a UIS developer's workbooks, proposes a step: a check, a fix, or escalate. Every proposal
+    goes through a safety mechanism. A forbidden step is sent back once, and a second block hands the incident to
+    a person. Fixes are verified on staging and come out as draft pull requests that are never merged
+    automatically.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">3</span> Live demo <span class="time">0:55 – 1:55</span></h2>
+  <p class="do">Laptop · Live incident tab, incident already drawn</p>
+  <div class="say">
+    <p>This is not a recording. The system has just hidden a fault. I do not know what it is either. It wrote
+    this ticket and this noisy log.</p>
+  </div>
+  <p class="do">Press ▶ Let the agent work</p>
+  <div class="say">
+    <p>Each line is a decision. These bars are its beliefs about the cause. Watch them move as evidence comes
+    in.</p>
+    <ul>
+      <li><span class="cue">If ⛔ appears:</span> that is the safety mechanism blocking a step the rules do not
+      allow.</li>
+    </ul>
+  </div>
+  <p class="do">Press 🔓 Reveal the hidden fault</p>
+  <div class="say">
+    <p>The hidden fault was <span class="fill">read it aloud</span>. And it
+    <span class="fill">fixed it</span> / <span class="fill">handed it over because the evidence pointed the wrong
+    way</span>.</p>
+  </div>
+  <p class="do">Switch to tab 2 · Stress test tiles</p>
+  <div class="say">
+    <p>One incident could be luck, so here are 200 that no one wrote. It resolved
+    <span class="fill">X</span> percent, and the rule violations carried out are zero.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">4</span> Results <span class="time">1:55 – 2:35</span></h2>
+  <p class="do">Poster · the three big numbers, then the Results and Challenges charts</p>
+  <div class="say">
+    <p>In the pilot: 15 training runs, and zero rule violations executed in 15,000 test incidents. The agents
+    reach the strongest baseline, the threshold policy, which is given the likelihood model they have to learn.
+    Behaviour follows cost: when escalation costs more, it escalates more and fixes wrongly less.</p>
+    <p>Both hypotheses were not supported, each for a clear reason. A block is free, so the agent leans on the
+    mechanism. And judging on resolution rewards a checklist that just retries fix after fix.</p>
+  </div>
+</section>
+
+<section class="close">
+  <h2><span class="num">5</span> Limits and next steps <span class="time">2:35 – 3:00</span></h2>
+  <p class="note">Poster · point to Conclusions &amp; Next Steps · do not skip</p>
+  <p>To be honest about it: these incidents come from my own scenario model, so this shows the pipeline works, not
+  that it matches real Directorate data. Next, I will use the UIS Part 3 workbook for real costs, charge a block,
+  and test on real tickets. Thank you.</p>
+</section>
+
+<div class="if" style="margin-top:14pt">
+  <p class="label">If time or the demo goes wrong</p>
+  <p><b>Running long:</b> skip the stress test and say “on 200 random incidents, zero violations.” Saves about
+  15 s.</p>
+  <p><b>Local model not responding:</b> “I will switch to the keyword reader. Everything else works the same.”
+  Pick <b>keyword</b> in the sidebar. Random incidents do not need the model.</p>
+  <p><b>App down:</b> show the Prototype panel on the poster and keep going.</p>
+  <p><b>The one line to land:</b> “It learns when to investigate, fix or escalate, and it never carries out a
+  forbidden action.”</p>
+</div>
+
+<footer>Full 10-minute version: live_demo_script.pdf · Typeset in Poppins and Lora.</footer>
+</body>
+</html>
