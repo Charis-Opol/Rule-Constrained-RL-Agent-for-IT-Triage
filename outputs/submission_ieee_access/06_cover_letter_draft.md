@@ -28,7 +28,7 @@ Thank you for considering this submission.
 Yours sincerely,
 
 Charis Opol
-On behalf of all authors: Lisa Lusinga Namugenyi, Nathaniel Mugenyi, Daniel Magero Mugulo, Cole Rodney Migisha, Ian Raymond Osolo
+On behalf of all authors: Lisa Lusinga Namugenyi, Nathaniel Mugenyi Anzo, Daniel Magero Mugulo, Cole Rodney Migisha, Raymond Ian Osolo
 Department of Computing and Technology, Faculty of Engineering, Design and Technology
 Uganda Christian University, Kampala, Mukono District, Uganda
 B29654@students.ucu.ac.ug · charisopol@gmail.com

@@ -71,11 +71,21 @@ KEYWORDS = ('Escalation, incident triage, IT incident management, reinforcement 
 TITLE = ('Reinforcement Learning for IT Incident Triage and Response: A Systematic Literature '
          'Review of Investigation, Action and Escalation')
 
-AUTHORS = ['Charis Opol', 'Lisa Lusinga Namugenyi', 'Nathaniel Mugenyi', 'Daniel Magero Mugulo',
-           'Cole Rodney Migisha', 'Ian Raymond Osolo']
+AUTHORS = ['Charis Opol', 'Lisa Lusinga Namugenyi', 'Nathaniel Mugenyi Anzo', 'Daniel Magero Mugulo',
+           'Cole Rodney Migisha', 'Raymond Ian Osolo']
 
-author_line = ', '.join(BS + 'uppercase{' + a + '}' + BS + 'authorrefmark{1}' for a in AUTHORS[:-1])
-author_line += ', and ' + BS + 'uppercase{' + AUTHORS[-1] + '}' + BS + 'authorrefmark{1}'
+# ORCID iDs as each author sent them; the ORCID logo after each name links to the record.
+ORCID = {'Charis Opol': '0009-0003-7417-7984', 'Lisa Lusinga Namugenyi': '0009-0008-1724-2168',
+         'Nathaniel Mugenyi Anzo': '0009-0000-5597-5567', 'Daniel Magero Mugulo': '0009-0005-1907-0927',
+         'Cole Rodney Migisha': '0009-0000-5311-2485', 'Raymond Ian Osolo': '0000-0001-9891-6161'}
+
+
+def author_tex(a):
+    return (BS + 'uppercase{' + a + '}' + BS + 'authorrefmark{1}~' + BS + 'href{https://orcid.org/'
+            + ORCID[a] + '}{' + BS + 'includegraphics[height=8pt]{orcid.png}}')
+
+
+author_line = ', '.join(author_tex(a) for a in AUTHORS[:-1]) + ', and ' + author_tex(AUTHORS[-1])
 
 PREAMBLE = r"""%% Manuscript for IEEE Access, prepared with the IEEE Access LaTeX template (29 April 2024).
 %% Compile with pdfLaTeX:  pdflatex manuscript ; bibtex manuscript ; pdflatex manuscript ; pdflatex manuscript
@@ -89,6 +99,7 @@ PREAMBLE = r"""%% Manuscript for IEEE Access, prepared with the IEEE Access LaTe
 \usepackage{array}
 \usepackage{tabularx}
 \usepackage[hyphens]{url}
+\usepackage[hidelinks]{hyperref}  % ORCID links on the author line
 
 \newcolumntype{L}{>{\raggedright\arraybackslash}X}
 \newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
@@ -226,7 +237,7 @@ BACK = r"""
 The audit files that support the findings of this review are provided as Supplementary File~2: the decision and reason for every screened record (\texttt{exclusion\_traceability.csv}), the outcome of every report sought (\texttt{fulltext\_decisions.csv}), the extraction form (\texttt{data\_extraction.csv}), the quality ratings (\texttt{quality\_appraisal.csv}), the study and thematic traceability matrices, the reconciliation of every PRISMA count (\texttt{prisma\_reconciliation.csv}), and the scripts that combined the exports, applied the automated filters and generated the tables and counts. The raw database exports and the full texts of the included studies are not shared, because the database licence terms and the publishers' copyright restrict their redistribution; the exports can be recreated by running the search strings in Table~\ref{tab:strings}.
 
 \section*{Acknowledgment}
-An AI assistant, Claude Opus 5.5 (Anthropic), was used in conducting this review: in developing the search strings, the eligibility criteria and the data-processing scripts, in title and abstract screening, in full-text assessment, in data extraction and in quality appraisal. Its use, and the limitation that these decisions were not independently duplicated, is described in Section~\ref{sec:ai} and Section~\ref{sec:limitations}. \tbc{AQ1: state whether, and in which sections, the assistant was also used to draft or edit the text of this article, and at what level; IEEE requires those sections to be identified.} The authors are accountable for every decision reported in this review and for the content of this article.
+An AI assistant, Claude Opus 5.5 (Anthropic), was used in conducting this review: in developing the search strings, the eligibility criteria and the data-processing scripts, in title and abstract screening, in full-text assessment, in data extraction and in quality appraisal. Its use, and the limitation that these decisions were not independently duplicated, is described in Section~\ref{sec:ai} and Section~\ref{sec:limitations}. The authors are accountable for every decision reported in this review and for the content of this article.
 
 This review was prepared during the first author's undergraduate research project at Uganda Christian University. Parts of the Introduction (the description of incident management and triage, the framing of triage as a sequence of decisions, and the requirements for rule enforcement and escalation) and the gap statements in Table~\ref{tab:objectives} draw on, and in places repeat wording from, Chapters One and Two of the project report, \emph{Investigate, Recommend or Escalate: A Rule-Constrained Reinforcement Learning Agent for IT Incident Triage under Ambiguous Evidence} (Uganda Christian University, 2026), which also summarises some findings of this review. The report is an unpublished university assessment document and has not been published or submitted to any journal.
 
@@ -236,12 +247,37 @@ This review was prepared during the first author's undergraduate research projec
 """
 
 BIOS = {
-    'Charis Opol': 'is an undergraduate student with the Department of Computing and Technology, '
-                   'Faculty of Engineering, Design and Technology, Uganda Christian University, Uganda. '
-                   + BS + 'tbc{AQ2: degree programme and expected year of completion, research interests, '
-                   'any memberships or awards.}',
+    'Charis Opol': ('is a final-year student pursuing the B.Sc. degree in computer science with the '
+                    'Faculty of Engineering, Design and Technology, Uganda Christian University, Uganda, '
+                    'which is expected in April 2027. Opol' + "'" + 's research interests include safe AI, '
+                    'applied machine learning, deep learning, explainable and interpretable deep '
+                    'learning, and computer vision.'),
 }
-for a in AUTHORS[1:]:
+FEDT = 'Faculty of Engineering, Design and Technology, Uganda Christian University, Uganda'
+BIOS.update({
+    'Lisa Lusinga Namugenyi': ('is a final-year student pursuing the B.Sc. degree in data science and '
+                               'analytics with the ' + FEDT + ', which is expected in April 2027. Namugenyi'
+                               + "'" + 's research interests include data science and machine learning.'),
+    'Nathaniel Mugenyi Anzo': ('is a final-year student pursuing the B.Sc. degree in computer science '
+                          '(Robotics and Artificial Intelligence track) with the ' + FEDT + ', which is '
+                          'expected in April 2027. His research interests include multi-agent systems '
+                          'and multi-agent path planning for robot swarms.'),
+    'Daniel Magero Mugulo': ('is a final-year student pursuing the B.Sc. degree in data science and '
+                             'analytics with the ' + FEDT + ', which is expected in April 2027. Mugulo'
+                             + "'" + 's research interests include bioinformatics and machine learning.'),
+    'Cole Rodney Migisha': ('is a final-year student pursuing the B.Sc. degree in computer science with '
+                            'the ' + FEDT + ', which is expected in April 2027. His research interests include computer vision, machine '
+                            'learning, automation, agentic AI systems and the philosophy of choice. He is '
+                            'interested in DevOps and machine learning operations (MLOps) engineering.'),
+    'Raymond Ian Osolo': ('is a Senior Lecturer with the Department of Computing and Technology, ' + FEDT
+                          + '. His research interests include deep learning for computer vision, in '
+                          'particular transformer-based image captioning, deep hashing for image '
+                          'retrieval and similarity search, and human activity recognition. He has '
+                          'published in ' + BS + 'emph{IEEE Access}, ' + BS + 'emph{Neurocomputing}, '
+                          + BS + 'emph{Applied Sciences} and ' + BS + 'emph{Information}. '
+                          + BS + 'tbc{AQ2: degrees (type, field, institution, year), any memberships or awards.}'),
+})
+for a in [x for x in AUTHORS if x not in BIOS]:
     BIOS[a] = ('is with the Department of Computing and Technology, Faculty of Engineering, Design and '
                'Technology, Uganda Christian University, Uganda. ' + BS
                + 'tbc{AQ2: current position, degrees (type, field, institution, year), research '
@@ -292,6 +328,7 @@ for f in TPL.iterdir():
         shutil.copy2(f, SRC / f.name)
 for f in ('logo.png', 'notaglinelogo.png', 'bullet.png'):
     shutil.copy2(TPL / f, SRC / f)
+shutil.copy2(SNCS / 'source' / 'orcid.png', SRC / 'orcid.png')
 for old, new in FIGS.items():
     for ext in ('.pdf', '.eps'):
         shutil.copy2(SNCS / 'source' / (old + ext), SRC / (new + ext))
@@ -317,6 +354,8 @@ ESM_EDITS = [
     (BS + 'textbf{Online Resource 1}', BS + 'textbf{Supplementary File 1}'),
     (BS + 'textbf{Journal:} SN Computer Science', BS + 'textbf{Journal:} IEEE Access'),
     ('are in Online Resource 2.', 'are in Supplementary File 2.'),
+    ('Ian Raymond Osolo', 'Raymond Ian Osolo'),
+    ('Nathaniel Mugenyi,', 'Nathaniel Mugenyi Anzo,'),  # full name, as he gave it  # name order as on his ORCID record
 ]
 for old, new in ESM_EDITS:
     if esm.count(old) != 1:

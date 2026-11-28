@@ -2,11 +2,18 @@
 
 Q1–Q5 block submission. Q6–Q9 are optional improvements.
 
-**Q1. Was AI used in writing the article text? (`[AQ1]` in the Acknowledgment)**
+**Q1. Was AI used in writing the article text? (closed by the authors, 28 November 2026)**
+The authors chose to keep the Acknowledgment as it is and removed the `[AQ1]` placeholder. The note below is kept for the record.
+
 IEEE requires the Acknowledgment to name the AI system, the sections where AI-generated content appears, and the level of use. The disclosure already covers the conduct of the review. It does not yet say whether Claude was used to draft, edit or convert the text of this article, including this IEEE conversion and the earlier AIR and SNCS editing. Please write one truthful sentence, for example "Claude Opus 5.5 was also used to edit and reformat the manuscript (all sections); the authors reviewed and revised all text." Then remove the placeholder.
 
 **Q2. Biographies for all six authors (`[AQ2]`)**
-IEEE Access requires a short biography for every author at submission. Each entry now gives only the affiliation that is in the paper. Each author should supply:
+IEEE Access requires a short biography for every author at submission. On 28 November 2026 biographies were written for Lisa Lusinga Namugenyi, Nathaniel Mugenyi, Daniel Magero Mugulo and Cole Rodney Migisha from what each of them sent. Raymond Ian Osolo's bio was added the same day: Senior Lecturer, with research interests taken from the six works on his ORCID record. Charis Opol's bio was added too, and every student bio now gives April 2027 as the expected completion. Ian's name now follows his ORCID record ("Raymond Ian Osolo") everywhere, including the author line and Supplementary File 1. **Still missing: Raymond Ian Osolo's degrees.** Points for the four done:
+- Nathaniel's full name, Nathaniel Mugenyi Anzo, is now used on the author line, in his bio, in Supplementary File 1, the cover letter and the portal text. Use the same name in the portal.
+- Cole's interests include "philosophy of life's choices"; the bio says "the philosophy of choice". Cole should confirm or drop it. His UACE and memberships were left out (IEEE bios list degrees, and he described the memberships as minor).
+- The author-contributions text in `07_submission_interface_text.md` now says the five co-authors reviewed the work and the manuscript (it said "supervised").
+
+For the two still missing, each author should supply:
 - degrees (type, field, institution, year)
 - current position
 - research interests

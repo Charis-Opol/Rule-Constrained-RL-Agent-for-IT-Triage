@@ -13,12 +13,12 @@ Sources (read on 27 November 2026): the IEEE Access pages *Preparing Your Articl
 | Abstract: one paragraph, 150–250 words, no abbreviations, references, equations or tables | Template | Done: 243 words in one paragraph. "IT" and "PRISMA" are written out; IEEE Xplore and ACM are names |
 | Keywords: 3 to 10, in alphabetical order | Checklist item 12; template | Done: 6 keywords, alphabetical. They are also selected in the portal |
 | Abbreviations defined again at first use in the body | Checklist item 11 | Done (unchanged from the SNCS text, which defines them in the body and lists them in Table 1) |
-| Under 20 pages recommended (no hard limit, no overlength charge) | Checklist item 17; APC page | Done: 18 pages including references and biographies |
-| Biographies for all authors, below the references | Checklist item 6 | **Placeholders only.** Six `IEEEbiographynophoto` entries contain the affiliation and `[AQ2]` placeholders (Q2) |
+| Under 20 pages recommended (no hard limit, no overlength charge) | Checklist item 17; APC page | Done: 19 pages including references and biographies |
+| Biographies for all authors, below the references | Checklist item 6 | **All six written.** Only Raymond Ian Osolo's degrees are still an `[AQ2]` placeholder (Q2) |
 | ORCID for the submitting author, public and populated | Checklist item 4 | Charis has ORCID 0009-0003-7417-7984; check that the profile is public and populated (Q5) |
 | Funding in the first-page footnote | Template (`\tfootnote`) | Done: "No funding was received for conducting this study." |
 | Corresponding author line | Template (`\corresp`) | Done: Charis Opol, both e-mail addresses |
-| AI use disclosed in the Acknowledgment: the tool, the sections it was used in, and the level of use | Submission guidelines; Author Center | Done for the conduct of the review. **Open:** use in writing the manuscript text (Q1, `[AQ1]` in the PDF) |
+| AI use disclosed in the Acknowledgment: the tool, the sections it was used in, and the level of use | Submission guidelines; Author Center | Done for the conduct of the review. The `[AQ1]` placeholder was removed on 28 November 2026 at the authors' decision; the statement does not cover AI use in writing the text (Q1) |
 | Prior dissemination disclosed | Author Center | Done: the paragraph on the project report is in the Acknowledgment |
 | Not under review at another journal | Author Center | **Check before submitting (Q4)** |
 | Similarity under 35% | Submission guidelines | Not measurable here. The overlap with the project report is declared; see `../submission_sncs/10_reuse_statement_and_overlap.md` |

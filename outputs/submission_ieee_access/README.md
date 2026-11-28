@@ -4,7 +4,7 @@ This is the systematic literature review retargeted to *IEEE Access* on 27 Novem
 
 | # | Deliverable | File |
 |---|---|---|
-| 1 | Manuscript PDF (IEEE Access template, 18 pages) | `Opol_et_al_IEEE_Access_manuscript.pdf` |
+| 1 | Manuscript PDF (IEEE Access template, 19 pages) | `Opol_et_al_IEEE_Access_manuscript.pdf` |
 | 2 | Flat LaTeX source: `manuscript.tex`, `references.bib`, `manuscript.bbl`, the template files (`ieeeaccess.cls`, `IEEEtran.bst`, `spotcolor.sty`, fonts, logos), figures `opol1`–`opol3` (.pdf and .eps) | `Opol_et_al_IEEE_Access_source.zip` (unzipped copy in `source/`) |
 | 3 | Supplementary File 1 (Tables S1–S4) and Supplementary File 2 (audit workbook) | `supplementary/opol_supplementary_1.pdf`, `supplementary/opol_supplementary_2.xlsx` |
 | 4 | Requirements checklist against the IEEE Access guidelines | `03_requirements_checklist.md` |
