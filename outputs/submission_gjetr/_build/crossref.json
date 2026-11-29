@@ -1,0 +1,1516 @@
+{
+ "chen2020": {
+  "doi": "10.1145/3368089.3417055",
+  "authors": [
+   [
+    "Chen",
+    "Zhuangbin"
+   ],
+   [
+    "Kang",
+    "Yu"
+   ],
+   [
+    "Li",
+    "Liqun"
+   ],
+   [
+    "Zhang",
+    "Xu"
+   ],
+   [
+    "Zhang",
+    "Hongyu"
+   ],
+   [
+    "Xu",
+    "Hui"
+   ],
+   [
+    "Zhou",
+    "Yangfan"
+   ],
+   [
+    "Yang",
+    "Li"
+   ],
+   [
+    "Sun",
+    "Jeffrey"
+   ],
+   [
+    "Xu",
+    "Zhangwei"
+   ],
+   [
+    "Dang",
+    "Yingnong"
+   ],
+   [
+    "Gao",
+    "Feng"
+   ],
+   [
+    "Zhao",
+    "Pu"
+   ],
+   [
+    "Qiao",
+    "Bo"
+   ],
+   [
+    "Lin",
+    "Qingwei"
+   ],
+   [
+    "Zhang",
+    "Dongmei"
+   ],
+   [
+    "Lyu",
+    "Michael R."
+   ]
+  ],
+  "title": "Towards intelligent incident management: why we need it and how we make it",
+  "cont": [
+   "Proceedings of the 28th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "1487-1497",
+  "art": null,
+  "year": 2020,
+  "upd": []
+ },
+ "kaelbling1998": {
+  "doi": "10.1016/S0004-3702(98)00023-X",
+  "authors": [
+   [
+    "Kaelbling",
+    "Leslie Pack"
+   ],
+   [
+    "Littman",
+    "Michael L."
+   ],
+   [
+    "Cassandra",
+    "Anthony R."
+   ]
+  ],
+  "title": "Planning and acting in partially observable stochastic domains",
+  "cont": [
+   "Artificial Intelligence"
+  ],
+  "vol": "101",
+  "iss": "1-2",
+  "page": "99-134",
+  "art": null,
+  "year": 1998,
+  "upd": []
+ },
+ "konighofer2025": {
+  "doi": "10.1145/3715958",
+  "authors": [
+   [
+    "Könighofer",
+    "Bettina"
+   ],
+   [
+    "Bloem",
+    "Roderick"
+   ],
+   [
+    "Jansen",
+    "Nils"
+   ],
+   [
+    "Junges",
+    "Sebastian"
+   ],
+   [
+    "Pranger",
+    "Stefan"
+   ]
+  ],
+  "title": "Shields for Safe Reinforcement Learning",
+  "cont": [
+   "Communications of the ACM"
+  ],
+  "vol": "68",
+  "iss": "11",
+  "page": "80-90",
+  "art": null,
+  "year": 2025,
+  "upd": []
+ },
+ "janisch2019": {
+  "doi": "10.1609/aaai.v33i01.33013959",
+  "authors": [
+   [
+    "Janisch",
+    "Jaromír"
+   ],
+   [
+    "Pevný",
+    "Tomáš"
+   ],
+   [
+    "Lisý",
+    "Viliam"
+   ]
+  ],
+  "title": "Classification with Costly Features Using Deep Reinforcement Learning",
+  "cont": [
+   "Proceedings of the AAAI Conference on Artificial Intelligence"
+  ],
+  "vol": "33",
+  "iss": "01",
+  "page": "3959-3966",
+  "art": null,
+  "year": 2019,
+  "upd": []
+ },
+ "kim2025": {
+  "doi": "10.1109/TDSC.2025.3592127",
+  "authors": [
+   [
+    "Kim",
+    "Yeongwoo"
+   ],
+   [
+    "Dán",
+    "György"
+   ]
+  ],
+  "title": "Dynamic Alert Prioritization for Real-Time Situational Awareness: A Hidden Markov Model Framework With Active Learning",
+  "cont": [
+   "IEEE Transactions on Dependable and Secure Computing"
+  ],
+  "vol": "22",
+  "iss": "6",
+  "page": "6913-6928",
+  "art": null,
+  "year": 2025,
+  "upd": []
+ },
+ "alshiekh2018": {
+  "doi": "10.1609/aaai.v32i1.11797",
+  "authors": [
+   [
+    "Alshiekh",
+    "Mohammed"
+   ],
+   [
+    "Bloem",
+    "Roderick"
+   ],
+   [
+    "Ehlers",
+    "Rüdiger"
+   ],
+   [
+    "Könighofer",
+    "Bettina"
+   ],
+   [
+    "Niekum",
+    "Scott"
+   ],
+   [
+    "Topcu",
+    "Ufuk"
+   ]
+  ],
+  "title": "Safe Reinforcement Learning via Shielding",
+  "cont": [
+   "Proceedings of the AAAI Conference on Artificial Intelligence"
+  ],
+  "vol": "32",
+  "iss": "1",
+  "page": null,
+  "art": null,
+  "year": 2018,
+  "upd": []
+ },
+ "ren2025": {
+  "doi": "10.3390/app15020951",
+  "authors": [
+   [
+    "Ren",
+    "Shaochen"
+   ],
+   [
+    "Jin",
+    "Jianian"
+   ],
+   [
+    "Niu",
+    "Guanchong"
+   ],
+   [
+    "Liu",
+    "Yang"
+   ]
+  ],
+  "title": "ARCS: Adaptive Reinforcement Learning Framework for Automated Cybersecurity Incident Response Strategy Optimization",
+  "cont": [
+   "Applied Sciences"
+  ],
+  "vol": "15",
+  "iss": "2",
+  "page": "951",
+  "art": null,
+  "year": 2025,
+  "upd": []
+ },
+ "pacella2026": {
+  "doi": "10.3390/a19080627",
+  "authors": [
+   [
+    "Pacella",
+    "Massimo"
+   ],
+   [
+    "Papadia",
+    "Gabriele"
+   ],
+   [
+    "Giliberti",
+    "Vincenzo"
+   ]
+  ],
+  "title": "Governed Agentic Process Automation: A Floor-Safety Guarantee for Compliance-Critical LLM Routing",
+  "cont": [
+   "Algorithms"
+  ],
+  "vol": "19",
+  "iss": "8",
+  "page": "627",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "alauthman2026": {
+  "doi": "10.1109/ICCIAA68481.2026.11543556",
+  "authors": [
+   [
+    "Alauthman",
+    "Mohammad"
+   ],
+   [
+    "Almomani",
+    "Ammar"
+   ],
+   [
+    "Al-Qerem",
+    "Ahmad"
+   ],
+   [
+    "Albesani",
+    "Ghadeer"
+   ],
+   [
+    "Alkasassbeh",
+    "Mouhammd"
+   ]
+  ],
+  "title": "Explainable Reinforcement Learning for Automated Incident Response in Critical Infrastructure",
+  "cont": [
+   "2026 2nd International Conference on Computational Intelligence Approaches and Applications (ICCIAA)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "1-7",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "ding2023": {
+  "doi": "10.1145/3611643.3613864",
+  "authors": [
+   [
+    "Ding",
+    "Ruomeng"
+   ],
+   [
+    "Zhang",
+    "Chaoyun"
+   ],
+   [
+    "Wang",
+    "Lu"
+   ],
+   [
+    "Xu",
+    "Yong"
+   ],
+   [
+    "Ma",
+    "Minghua"
+   ],
+   [
+    "Wu",
+    "Xiaomin"
+   ],
+   [
+    "Zhang",
+    "Meng"
+   ],
+   [
+    "Chen",
+    "Qingjun"
+   ],
+   [
+    "Gao",
+    "Xin"
+   ],
+   [
+    "Gao",
+    "Xuedong"
+   ],
+   [
+    "Fan",
+    "Hao"
+   ],
+   [
+    "Rajmohan",
+    "Saravan"
+   ],
+   [
+    "Lin",
+    "Qingwei"
+   ],
+   [
+    "Zhang",
+    "Dongmei"
+   ]
+  ],
+  "title": "TraceDiag: Adaptive, Interpretable, and Efficient Root Cause Analysis on Large-Scale Microservice Systems",
+  "cont": [
+   "Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "1762-1773",
+  "art": null,
+  "year": 2023,
+  "upd": []
+ },
+ "dunsin2025": {
+  "doi": "10.1016/j.hcc.2025.100299",
+  "authors": [
+   [
+    "Dunsin",
+    "Dipo"
+   ],
+   [
+    "Ghanem",
+    "Mohamed Chahine"
+   ],
+   [
+    "Ouazzane",
+    "Karim"
+   ],
+   [
+    "Vassilev",
+    "Vassil"
+   ]
+  ],
+  "title": "Reinforcement learning for an efficient and effective malware investigation during cyber incident response",
+  "cont": [
+   "High-Confidence Computing"
+  ],
+  "vol": "5",
+  "iss": "3",
+  "page": "100299",
+  "art": "100299",
+  "year": 2025,
+  "upd": []
+ },
+ "hammar2025": {
+  "doi": "10.1145/3733799.3762965",
+  "authors": [
+   [
+    "Hammar",
+    "Kim"
+   ],
+   [
+    "Li",
+    "Tao"
+   ]
+  ],
+  "title": "Online Incident Response Planning under Model Misspecification through Bayesian Learning and Belief Quantization",
+  "cont": [
+   "Proceedings of the 18th ACM Workshop on Artificial Intelligence and Security"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "40-51",
+  "art": null,
+  "year": 2025,
+  "upd": []
+ },
+ "hammar2026belief": {
+  "doi": "10.1109/TIFS.2026.3709131",
+  "authors": [
+   [
+    "Hammar",
+    "Kim"
+   ],
+   [
+    "Li",
+    "Yuchao"
+   ],
+   [
+    "Alpcan",
+    "Tansu"
+   ],
+   [
+    "Lupu",
+    "Emil C."
+   ],
+   [
+    "Bertsekas",
+    "Dimitri P."
+   ]
+  ],
+  "title": "Adaptive Network Security Policies via Belief Aggregation and Rollout",
+  "cont": [
+   "IEEE Transactions on Information Forensics and Security"
+  ],
+  "vol": "21",
+  "iss": null,
+  "page": "6544-6559",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "wang2023hrlhf": {
+  "doi": "10.1145/3580305.3599934",
+  "authors": [
+   [
+    "Wang",
+    "Lu"
+   ],
+   [
+    "Zhang",
+    "Chaoyun"
+   ],
+   [
+    "Ding",
+    "Ruomeng"
+   ],
+   [
+    "Xu",
+    "Yong"
+   ],
+   [
+    "Chen",
+    "Qihang"
+   ],
+   [
+    "Zou",
+    "Wentao"
+   ],
+   [
+    "Chen",
+    "Qingjun"
+   ],
+   [
+    "Zhang",
+    "Meng"
+   ],
+   [
+    "Gao",
+    "Xuedong"
+   ],
+   [
+    "Fan",
+    "Hao"
+   ],
+   [
+    "Rajmohan",
+    "Saravan"
+   ],
+   [
+    "Lin",
+    "Qingwei"
+   ],
+   [
+    "Zhang",
+    "Dongmei"
+   ]
+  ],
+  "title": "Root Cause Analysis for Microservice Systems via Hierarchical Reinforcement Learning from Human Feedback",
+  "cont": [
+   "Proceedings of the 29th ACM SIGKDD Conference on Knowledge Discovery and Data Mining"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "5116-5125",
+  "art": null,
+  "year": 2023,
+  "upd": []
+ },
+ "peralta2025": {
+  "doi": "10.3390/math13121941",
+  "authors": [
+   [
+    "Peralta",
+    "Arturo"
+   ],
+   [
+    "Olivas",
+    "José A."
+   ],
+   [
+    "Navarro-Illana",
+    "Pedro"
+   ],
+   [
+    "Alvarado",
+    "Juan"
+   ]
+  ],
+  "title": "A Hybrid Mathematical Framework for Dynamic Incident Prioritization Using Fuzzy Q-Learning and Text Analytics",
+  "cont": [
+   "Mathematics"
+  ],
+  "vol": "13",
+  "iss": "12",
+  "page": "1941",
+  "art": null,
+  "year": 2025,
+  "upd": []
+ },
+ "okafor2026": {
+  "doi": "10.1016/j.mlwa.2026.100984",
+  "authors": [
+   [
+    "Okafor",
+    "Emmanuel"
+   ]
+  ],
+  "title": "A leakage-free benchmark of offline policy learning for SOC alert triage",
+  "cont": [
+   "Machine Learning with Applications"
+  ],
+  "vol": "25",
+  "iss": null,
+  "page": "100984",
+  "art": "100984",
+  "year": 2026,
+  "upd": []
+ },
+ "saeed2025": {
+  "doi": "10.1109/ACCESS.2025.3576506",
+  "authors": [
+   [
+    "Saeed",
+    "Mozamel M."
+   ]
+  ],
+  "title": "An AI-Driven Cybersecurity Framework for IoT: Integrating LSTM-Based Anomaly Detection, Reinforcement Learning, and Post-Quantum Encryption",
+  "cont": [
+   "IEEE Access"
+  ],
+  "vol": "13",
+  "iss": null,
+  "page": "104027-104036",
+  "art": null,
+  "year": 2025,
+  "upd": []
+ },
+ "noorulhassan2026": {
+  "doi": "10.1109/TQCEBT67648.2026.11681196",
+  "authors": [
+   [
+    "S",
+    "Noorul Hassan"
+   ],
+   [
+    "K",
+    "Sivaraman"
+   ]
+  ],
+  "title": "An Intelligent Proactive Cyber Threat Prediction Model Leveraging Self-Supervised Deep Learning and Reinforcement-Based Control Strategies",
+  "cont": [
+   "2026 International Conference on Trends in Quantum Computing and Emerging Business Technologies (TQCEBT)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "1-6",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "singh2026": {
+  "doi": "10.1109/ICAIIA70172.2026.11691884",
+  "authors": [
+   [
+    "Singh",
+    "Tanay"
+   ]
+  ],
+  "title": "Autonomous AI Decision Control Tower: A Deterministic Multi-Agent Decision Intelligence Framework for Enterprise NoOps",
+  "cont": [
+   "2026 IEEE 1st International Conference on Artificial Intelligence Implementation &amp; Applications (ICAIIA)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "190-195",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "babar2026": {
+  "doi": "10.1145/3765622",
+  "authors": [
+   [
+    "Babar",
+    "Ayesha"
+   ],
+   [
+    "Halabi",
+    "Talal"
+   ],
+   [
+    "Zulkernine",
+    "Mohammad"
+   ]
+  ],
+  "title": "Autonomous and Adaptive Cyber Incident Detection and Response in Industrial Cyber-Physical Systems Using Hierarchical Reinforcement Learning",
+  "cont": [
+   "ACM Transactions on Cyber-Physical Systems"
+  ],
+  "vol": "10",
+  "iss": "1",
+  "page": "1-27",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "rojasrodriguez2026": {
+  "doi": "10.1145/3748522.3779836",
+  "authors": [
+   [
+    "Rojas Rodriguez",
+    "Jhon Sebastian"
+   ],
+   [
+    "Lahmadi",
+    "Abdelkader"
+   ],
+   [
+    "Rusinowitch",
+    "Michael"
+   ]
+  ],
+  "title": "CauseRL: Reinforcement Learning-based Random Walks for Root Cause Analysis in Microservices",
+  "cont": [
+   "Proceedings of the 41st ACM/SIGAPP Symposium on Applied Computing"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "257-264",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "khozam2025": {
+  "doi": "10.1145/3726122.3726282",
+  "authors": [
+   [
+    "Khozam",
+    "Shurok"
+   ],
+   [
+    "Blanc",
+    "Gregory"
+   ],
+   [
+    "Tixeuil",
+    "Sebastien"
+   ],
+   [
+    "Totel",
+    "Eric"
+   ]
+  ],
+  "title": "DAMS: Double Deep Q-Network Approach for DDoS Attack Mitigation in SDN",
+  "cont": [
+   "Proceedings of the 8th International Conference on Future Networks &amp; Distributed Systems"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "1049-1056",
+  "art": null,
+  "year": 2024,
+  "upd": []
+ },
+ "koupaei2026": {
+  "doi": "10.59543/jidmis.v3.1073",
+  "authors": [
+   [
+    "Alireza Nik Aein Koupaei, Ilker Demirkol",
+    ""
+   ]
+  ],
+  "title": "Designing a Scalable and Adaptive Cyber Incident Response (DACIR) Framework for SMEs",
+  "cont": [
+   "Journal of Intelligent Decision Making and Information Science"
+  ],
+  "vol": "3",
+  "iss": "5s",
+  "page": "131-141",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "elicha2026": {
+  "doi": "10.1016/j.future.2025.108314",
+  "authors": [
+   [
+    "Elicha",
+    "Jacobo"
+   ],
+   [
+    "Lopez",
+    "Javier"
+   ]
+  ],
+  "title": "Dispatching advanced and adaptive intrusion responses for IIoT-based systems",
+  "cont": [
+   "Future Generation Computer Systems"
+  ],
+  "vol": "179",
+  "iss": null,
+  "page": "108314",
+  "art": "108314",
+  "year": 2026,
+  "upd": []
+ },
+ "sahin2026": {
+  "doi": "10.3390/electronics15184084",
+  "authors": [
+   [
+    "Şahin",
+    "Fatih"
+   ],
+   [
+    "Mert",
+    "Necibe Sare"
+   ]
+  ],
+  "title": "Dual-Threshold Conformal Deferral for Trustworthy Security Alert Triage",
+  "cont": [
+   "Electronics"
+  ],
+  "vol": "15",
+  "iss": "18",
+  "page": "4084",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "nimmathi2026": {
+  "doi": "10.1109/ICCVBIC71195.2026.11689187",
+  "authors": [
+   [
+    "Nimmathi",
+    "Shekar Reddy"
+   ]
+  ],
+  "title": "Hybrid Reinforcement Learning and Agentic Artificial Intelligence Framework for Predictive Platform Operations and DevOps Orchestration",
+  "cont": [
+   "2026 7th International Conference On Computational Vision and Bio Inspired Computing (ICCVBIC)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "1197-1203",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "castro2025": {
+  "doi": "10.1109/CAI64502.2025.00195",
+  "authors": [
+   [
+    "Castro",
+    "Sebastián R."
+   ],
+   [
+    "Campbell",
+    "Roberto"
+   ],
+   [
+    "Lau",
+    "Nancy"
+   ],
+   [
+    "Villalobos",
+    "Octavio"
+   ],
+   [
+    "Duan",
+    "Jiaqi"
+   ],
+   [
+    "Cardenas",
+    "Alvaro A."
+   ]
+  ],
+  "title": "Large Language Models are Autonomous Cyber Defenders",
+  "cont": [
+   "2025 IEEE Conference on Artificial Intelligence (CAI)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "1125-1132",
+  "art": null,
+  "year": 2025,
+  "upd": []
+ },
+ "contractor2025": {
+  "doi": "10.1109/ICMLC66258.2025.11280109",
+  "authors": [
+   [
+    "Contractor",
+    "Faizan"
+   ],
+   [
+    "Li",
+    "Li"
+   ],
+   [
+    "Al Mallah",
+    "Ranwa"
+   ]
+  ],
+  "title": "Learning to Communicate in Multi-Agent Reinforcement Learning for Autonomous Cyber Defence",
+  "cont": [
+   "2025 International Conference on Machine Learning and Cybernetics (ICMLC)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "26-31",
+  "art": null,
+  "year": 2025,
+  "upd": []
+ },
+ "ghanem2026": {
+  "doi": "10.1038/s41598-026-57787-6",
+  "authors": [
+   [
+    "Ghanem",
+    "Mohamed Chahine"
+   ],
+   [
+    "Wojtczak",
+    "Dominik"
+   ],
+   [
+    "Benkhelifa",
+    "Elhadj"
+   ],
+   [
+    "Kheddar",
+    "Hamza"
+   ],
+   [
+    "Nepomuceno",
+    "Erivelton G."
+   ],
+   [
+    "Li",
+    "Wanpeng"
+   ]
+  ],
+  "title": "Leveraging reinforcement learning for an efficient windows registry analysis during cyber incident response",
+  "cont": [
+   "Scientific Reports"
+  ],
+  "vol": "16",
+  "iss": "1",
+  "page": null,
+  "art": "26867",
+  "year": 2026,
+  "upd": []
+ },
+ "varsha2025": {
+  "doi": "10.1109/ICUIS67429.2025.11380737",
+  "authors": [
+   [
+    "P",
+    "Varsha M"
+   ],
+   [
+    "S",
+    "Samyuktha"
+   ],
+   [
+    "S",
+    "Manochithra"
+   ],
+   [
+    "K",
+    "Sudha"
+   ]
+  ],
+  "title": "LLM-Powered Deep Reinforcement Learning for Predictive Cyber Threat Mitigation",
+  "cont": [
+   "2025 5th International Conference on Ubiquitous Computing and Intelligent Information Systems (ICUIS)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "1020-1025",
+  "art": null,
+  "year": 2025,
+  "upd": []
+ },
+ "jaber2025": {
+  "doi": "10.1109/ICMCIS64378.2025.11047892",
+  "authors": [
+   [
+    "Jaber",
+    "Aws"
+   ],
+   [
+    "Endregard",
+    "Monica"
+   ],
+   [
+    "Mancini",
+    "Federico"
+   ],
+   [
+    "Grov",
+    "Gudmund"
+   ]
+  ],
+  "title": "Mission-Aware Cyber Incident Response Generation Using Reinforcement Learning",
+  "cont": [
+   "2025 International Conference on Military Communication and Information Systems (ICMCIS)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "1-10",
+  "art": null,
+  "year": 2025,
+  "upd": []
+ },
+ "wang2024mrca": {
+  "doi": "10.1145/3691620.3695485",
+  "authors": [
+   [
+    "Wang",
+    "Yidan"
+   ],
+   [
+    "Zhu",
+    "Zhouruixing"
+   ],
+   [
+    "Fu",
+    "Qiuai"
+   ],
+   [
+    "Ma",
+    "Yuchi"
+   ],
+   [
+    "He",
+    "Pinjia"
+   ]
+  ],
+  "title": "MRCA: Metric-level Root Cause Analysis for Microservices via Multi-Modal Data",
+  "cont": [
+   "Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "1057-1068",
+  "art": null,
+  "year": 2024,
+  "upd": []
+ },
+ "aenugu2026": {
+  "doi": "10.1109/ICCVBIC71195.2026.11688912",
+  "authors": [
+   [
+    "Aenugu",
+    "Goutham Reddy"
+   ]
+  ],
+  "title": "Multi-Agent Proximal Policy Optimization Framework for Autonomous Reliability Engineering in Kubernetes-Based Cloud-Native Distributed Systems",
+  "cont": [
+   "2026 7th International Conference On Computational Vision and Bio Inspired Computing (ICCVBIC)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "500-506",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "alturkistani2022": {
+  "doi": "10.11591/ijece.v12i6.pp6768-6776",
+  "authors": [
+   [
+    "Alturkistani",
+    "Hilala"
+   ],
+   [
+    "El-Affendi",
+    "Mohammed A."
+   ]
+  ],
+  "title": "Optimizing cybersecurity incident response decisions using deep reinforcement learning",
+  "cont": [
+   "International Journal of Electrical and Computer Engineering (IJECE)"
+  ],
+  "vol": "12",
+  "iss": "6",
+  "page": "6768",
+  "art": null,
+  "year": 2022,
+  "upd": []
+ },
+ "bhosale2026": {
+  "doi": "10.1109/CONIT69683.2026.11620809",
+  "authors": [
+   [
+    "Bhosale",
+    "Atharva"
+   ],
+   [
+    "Rambhia",
+    "Jeenal"
+   ],
+   [
+    "Kharche",
+    "Shubhangi"
+   ],
+   [
+    "Kadam",
+    "Sheetal"
+   ],
+   [
+    "Dhupkar",
+    "Atharv Amol"
+   ],
+   [
+    "Sanjay Gupta",
+    "Aman"
+   ]
+  ],
+  "title": "PhishRL: An End-to-End Reinforcement Learning Pipeline for Automated Email Threat Triage",
+  "cont": [
+   "2026 6th International Conference on Intelligent Technologies (CONIT)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "1-7",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "hughes2022": {
+  "doi": "10.1109/CSR54599.2022.9850304",
+  "authors": [
+   [
+    "Hughes",
+    "Kieran"
+   ],
+   [
+    "McLaughlin",
+    "Kieran"
+   ],
+   [
+    "Sezer",
+    "Sakir"
+   ]
+  ],
+  "title": "Policy-Based Profiles for Network Intrusion Response Systems",
+  "cont": [
+   "2022 IEEE International Conference on Cyber Security and Resilience (CSR)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "279-286",
+  "art": null,
+  "year": 2022,
+  "upd": []
+ },
+ "wu2026": {
+  "doi": "10.1109/ICETCI68937.2026.11610700",
+  "authors": [
+   [
+    "Wu",
+    "Zhengdong"
+   ],
+   [
+    "Fu",
+    "Haixiang"
+   ],
+   [
+    "Wang",
+    "Lin"
+   ],
+   [
+    "Wang",
+    "Xinqiang"
+   ],
+   [
+    "Zhang",
+    "Shujun"
+   ],
+   [
+    "Xiang",
+    "Yuzhe"
+   ],
+   [
+    "Ge",
+    "Weiyi"
+   ]
+  ],
+  "title": "Research on Cross-Layer Link Fault Root Cause Localization Algorithm for Microservice Architecture Integrating Deep Reinforcement Learning",
+  "cont": [
+   "2026 IEEE 6th International Conference on Electronic Technology, Communication and Information (ICETCI)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "421-426",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "ravi2025": {
+  "doi": "10.1109/ICAFT66710.2025.11453104",
+  "authors": [
+   [
+    "Ravi",
+    "Remya V."
+   ],
+   [
+    "K. K",
+    "Priyanga"
+   ],
+   [
+    "M. D",
+    "Adarsh"
+   ]
+  ],
+  "title": "SAFE-HGX: A Hierarchical and Safety-Aware Reinforcement Learning Framework for Intrusion Response in Industrial Control Systems",
+  "cont": [
+   "2025 1st International Conference on Advancement in Futuristic Technologies (ICAFT)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "1-8",
+  "art": null,
+  "year": 2025,
+  "upd": []
+ },
+ "yuan2026": {
+  "doi": "10.1145/3817124.3817267",
+  "authors": [
+   [
+    "Yuan",
+    "Yingqiang"
+   ]
+  ],
+  "title": "Self-Healing and Intelligent Root Cause Analysis System for Data Link Faults in Cloud-Native Environments",
+  "cont": [
+   "Proceedings of the 2026 6th International Conference on Applied Mathematics, Modelling and Intelligent Computing"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "941-946",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "nyberg2024": {
+  "doi": "10.1109/CSR61664.2024.10679456",
+  "authors": [
+   [
+    "Nyberg",
+    "Jakob"
+   ],
+   [
+    "Johnson",
+    "Pontus"
+   ]
+  ],
+  "title": "Structural Generalization in Autonomous Cyber Incident Response with Message-Passing Neural Networks and Reinforcement Learning",
+  "cont": [
+   "2024 IEEE International Conference on Cyber Security and Resilience (CSR)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "282-289",
+  "art": null,
+  "year": 2024,
+  "upd": []
+ },
+ "raj2026": {
+  "doi": "10.1109/ICSSIT69151.2026.11656470",
+  "authors": [
+   [
+    "Raj",
+    "A Pramod"
+   ],
+   [
+    "Gantayat",
+    "Sasanko Sekhar"
+   ],
+   [
+    "Sharma",
+    "K Venkatesh"
+   ]
+  ],
+  "title": "XAI-HDRL: An Intelligent Framework for Cyber Threat Prediction and Automated Security Response",
+  "cont": [
+   "2026 7th International Conference on Smart Systems and Inventive Technology (ICSSIT)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "1115-1123",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "manojkumar2026": {
+  "doi": "10.1109/ICAISS68683.2026.11525610",
+  "authors": [
+   [
+    "R",
+    "Manoj Kumar"
+   ],
+   [
+    "K",
+    "Srinivasan"
+   ],
+   [
+    "S",
+    "Rohidh"
+   ],
+   [
+    "D",
+    "Sibirajan"
+   ],
+   [
+    "G",
+    "Sakthivel"
+   ],
+   [
+    "G",
+    "Iniavan"
+   ]
+  ],
+  "title": "Adaptive NeuroDefense: Graph Neural Network and Reinforcement Learning-based Self-Healing Cybersecurity Architecture",
+  "cont": [
+   "2026 Fourth International Conference on Augmented Intelligence and Sustainable Systems (ICAISS)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "251-257",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "bompally2026": {
+  "doi": "10.1109/ICoECIT68303.2026.11497511",
+  "authors": [
+   [
+    "Bompally",
+    "Santosh Datta"
+   ]
+  ],
+  "title": "AI-Powered Incident Response Framework for Secure DevOps Environments",
+  "cont": [
+   "2026 IEEE International Conference on Emerging Computing and Intelligent Technologies (ICoECIT)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "1-6",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "reddyavula2026": {
+  "doi": "10.1109/ICBDML68582.2026.11544635",
+  "authors": [
+   [
+    "Reddy Avula",
+    "Chandra Shekar"
+   ]
+  ],
+  "title": "XAI for Automated Prediction Model for Cyber Incident Response and Security Support in Cloud",
+  "cont": [
+   "2026 2nd International Conference on Big Data &amp;amp; Machine Learning (ICBDML)"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "1-6",
+  "art": null,
+  "year": 2026,
+  "upd": []
+ },
+ "page2021": {
+  "doi": "10.1136/bmj.n71",
+  "authors": [
+   [
+    "Page",
+    "Matthew J"
+   ],
+   [
+    "McKenzie",
+    "Joanne E"
+   ],
+   [
+    "Bossuyt",
+    "Patrick M"
+   ],
+   [
+    "Boutron",
+    "Isabelle"
+   ],
+   [
+    "Hoffmann",
+    "Tammy C"
+   ],
+   [
+    "Mulrow",
+    "Cynthia D"
+   ],
+   [
+    "Shamseer",
+    "Larissa"
+   ],
+   [
+    "Tetzlaff",
+    "Jennifer M"
+   ],
+   [
+    "Akl",
+    "Elie A"
+   ],
+   [
+    "Brennan",
+    "Sue E"
+   ],
+   [
+    "Chou",
+    "Roger"
+   ],
+   [
+    "Glanville",
+    "Julie"
+   ],
+   [
+    "Grimshaw",
+    "Jeremy M"
+   ],
+   [
+    "Hróbjartsson",
+    "Asbjørn"
+   ],
+   [
+    "Lalu",
+    "Manoj M"
+   ],
+   [
+    "Li",
+    "Tianjing"
+   ],
+   [
+    "Loder",
+    "Elizabeth W"
+   ],
+   [
+    "Mayo-Wilson",
+    "Evan"
+   ],
+   [
+    "McDonald",
+    "Steve"
+   ],
+   [
+    "McGuinness",
+    "Luke A"
+   ],
+   [
+    "Stewart",
+    "Lesley A"
+   ],
+   [
+    "Thomas",
+    "James"
+   ],
+   [
+    "Tricco",
+    "Andrea C"
+   ],
+   [
+    "Welch",
+    "Vivian A"
+   ],
+   [
+    "Whiting",
+    "Penny"
+   ],
+   [
+    "Moher",
+    "David"
+   ]
+  ],
+  "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+  "cont": [
+   "BMJ"
+  ],
+  "vol": null,
+  "iss": null,
+  "page": "n71",
+  "art": null,
+  "year": 2021,
+  "upd": []
+ },
+ "tong2020": {
+  "doi": "10.1609/aaai.v34i01.5442",
+  "authors": [
+   [
+    "Tong",
+    "Liang"
+   ],
+   [
+    "Laszka",
+    "Aron"
+   ],
+   [
+    "Yan",
+    "Chao"
+   ],
+   [
+    "Zhang",
+    "Ning"
+   ],
+   [
+    "Vorobeychik",
+    "Yevgeniy"
+   ]
+  ],
+  "title": "Finding Needles in a Moving Haystack: Prioritizing Alerts with Adversarial Reinforcement Learning",
+  "cont": [
+   "Proceedings of the AAAI Conference on Artificial Intelligence"
+  ],
+  "vol": "34",
+  "iss": "01",
+  "page": "946-953",
+  "art": null,
+  "year": 2020,
+  "upd": []
+ }
+}
